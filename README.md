@@ -382,7 +382,7 @@ This project is licensed under the **MIT License**.
 
 Diploma in Computer Science & Engineering Student
 
-Cybersecurity Enthusiast | Python Learner
+Cybersecurity Enthusiast | Data Science with Python Learner
 
 ---
 
@@ -392,11 +392,11 @@ https://github.com/pashteshubham9-afk
 
 ## Repository
 
-**Add the Task 3 repository link after creating the GitHub repository.**
+[https://github.com/pashteshubham9-afk/Secure-Code-Assessment](https://github.com/pashteshubham9-afk/Secure-Code-Assessment)
 
 ## LinkedIn
 
-**Add the LinkedIn project/demo post link after publishing the project.**
+www.linkedin.com/in/shubham-pashte-36b6153b2
 
 ---
 
